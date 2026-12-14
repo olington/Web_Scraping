@@ -33,7 +33,7 @@ min_temp: the minimum temperature, in Celsius, of a single Martian day (sol)
 pressure: The atmospheric pressure at Curiosity's location
 Examine the data types that are currently associated with each column. If necessary, cast (or convert) the data to the appropriate datetime, int, or float data types.
 
-Analyse your dataset by using Pandas functions to answer the following questions:
+Analysed dataset by using Pandas functions to answer the following questions:
 
 How many months exist on Mars?
 How many Martian (and not Earth) days worth of data exist in the scraped dataset?
@@ -46,26 +46,22 @@ Plot the results as a bar chart.
 About how many terrestrial (Earth) days exist in a Martian year? To answer this question:
 Consider how many days elapse on Earth in the time that Mars circles the Sun once.
 Visually estimate the result by plotting the daily minimum temperature.
-Export the DataFrame to a CSV file.
+Exported the DataFrame to a CSV file.
 
 Requirements
-Part 1: Scrape Titles and Preview Text from Mars News (40 points)
-Automated browsing (with Splinter) was used to visit the Mars news site, and the HTML code was extracted (with Beautiful Soup). (10 points)
+Part 1: Scrape Titles and Preview Text from Mars News 
+Automated browsing (with Splinter) was used to visit the Mars news site, and the HTML code was extracted (with Beautiful Soup). 
 
-The titles and preview text of the news articles were scraped and extracted. (20 points)
+The titles and preview text of the news articles were scraped and extracted. 
 
-The scraped information was stored in the specified Python data structure—specifically, a list of dictionaries. (10 points)
+The scraped information was stored in the specified Python data structure—specifically, a list of dictionaries. 
 
-Part 2: Scrape and Analyse Mars Weather Data (60 points)
-The HTML table was extracted into a Pandas DataFrame. Either Pandas or Splinter and Beautiful Soup were used to scrape the data. The columns have the correct headings and data types. (15 points)
+Part 2: Scrape and Analyse Mars Weather Data 
+The HTML table was extracted into a Pandas DataFrame. Either Pandas or Splinter and Beautiful Soup were used to scrape the data. The columns have the correct headings and data types. 
 
-The data was analysed to answer the following questions: (10 points)
+The data was analysed to answer the following questions: 
+How many months exist on Mars? 
+How many Martian days' worth of data are there? 
+The data was analysed to answer the following questions, and a data visualisation was created to support each answer: 
 
-How many months exist on Mars? (5 points)
-How many Martian days' worth of data are there? (5 points)
-The data was analysed to answer the following questions, and a data visualisation was created to support each answer: (30 points)
 
-Assistance from the following-
-• Tutorial with Michael Wenz • Ask BCS sessions • ChatGPT References:
-
-In-class activities used for this assignment: [https://git.bootcampcontent.com/University-of-Adelaide/UADEL-VIRT-DATA-PT-06-2023-U-LOLC/-/tree/main/01-Lesson-Plans/06-Python-APIs](https://git.bootcampcontent.com/University-of-Adelaide/UADEL-VIRT-DATA-PT-06-2023-U-LOLC/-/tree/main/01-Lesson-Plans/11-Data-Collection)
